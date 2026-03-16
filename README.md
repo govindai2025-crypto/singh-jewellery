@@ -24,7 +24,7 @@ Firebase may automatically collect certain technical information such as:
 This information is used only for maintaining and improving the application.
 
 For more information, please review Google's privacy policy:
-https://policies.google.com/privacy
+https://github.com/govindai2025-crypto/singh-jewellery/edit/main/README.md
 
 ## 3. How We Use Information
 
